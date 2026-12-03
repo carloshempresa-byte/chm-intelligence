@@ -1,0 +1,204 @@
+{
+ "build_dir": "<scratch>/v15/build",
+ "output": "<scratch>/v15/build/the_top_ones_scariest_bear_encounters_1080p.mp4",
+ "font": "<scratch>/assets/ArchivoBlack-Regular.ttf",
+ "blue": "#44C9F0",
+ "title": [
+  [
+   [
+    "RANKING",
+    "w"
+   ],
+   [
+    "THE",
+    "w"
+   ],
+   [
+    "SCARIEST",
+    "b"
+   ]
+  ],
+  [
+   [
+    "BEAR",
+    "b"
+   ],
+   [
+    "ENCOUNTERS",
+    "w"
+   ]
+  ]
+ ],
+ "zoom": 1.1,
+ "grade": {
+  "contrast": 1.07,
+  "brightness": 0.01,
+  "saturation": 1.14,
+  "gamma": 1.0
+ },
+ "layout": {
+  "title_top": 138,
+  "title_max_size": 86,
+  "title_max_width": 960,
+  "title_line_gap": 1.13,
+  "video_y": 318,
+  "video_h": 870,
+  "list_top": 1205,
+  "list_bottom": 1600,
+  "row_h_max": 58,
+  "list_font_ratio": 0.72,
+  "list_x": 78,
+  "name_max_x": 905
+ },
+ "audio": {
+  "music": "<scratch>/assets/music/51.mp3",
+  "music_offset": 0.0,
+  "whoosh": "<scratch>/assets/sfx/1490.mp3",
+  "whoosh_peak": 0.7,
+  "whoosh_gain_db": 4,
+  "fade_out": 2.0,
+  "lufs": -14,
+  "true_peak": -5.0,
+  "music_meta": {
+   "title": "Sports Highlights",
+   "artist": "Ahjay Stelino",
+   "source": "Mixkit",
+   "license": "Mixkit Stock Music Free License",
+   "url": "https://mixkit.co/free-stock-music/mood/energetic/",
+   "license_url": "https://mixkit.co/license/#musicFree"
+  },
+  "sfx_meta": {
+   "title": "Fast whoosh transition",
+   "source": "Mixkit",
+   "license": "Mixkit Sound Effects Free License",
+   "url": "https://mixkit.co/free-sound-effects/whoosh/"
+  }
+ },
+ "post": {
+  "title": "Ranking the SCARIEST Bear Encounters 🐻 #shorts",
+  "main_keyword": "SCARIEST",
+  "hook": "Which one would make you run the fastest? Drop your #1 👇",
+  "hashtags": [
+   "#bearencounter",
+   "#bears",
+   "#wildlife"
+  ],
+  "niche_terms": [
+   "bearencounter",
+   "bears",
+   "bear",
+   "wildlife",
+   "encounter"
+  ]
+ },
+ "clips": [
+  {
+   "rank": 4,
+   "name": "Bear at the Back Door",
+   "src": "<scratch>/dl/ig_DfChB9yRuYV/full.mp4",
+   "start": 3.0,
+   "end": 17.0,
+   "flip": false,
+   "focus_x": 0.5,
+   "focus_y": 0.5,
+   "source_type": "amador",
+   "creator": "ourhomeinstowe",
+   "creator_name": "Nikki & Steve White",
+   "url": "https://www.instagram.com/reel/DfChB9yRuYV",
+   "views": 1400000,
+   "zoom": 1.0
+  },
+  {
+   "rank": 6,
+   "name": "Dinner With Two Bears",
+   "src": "<scratch>/dl/ig_DgCSB5_qjCZ/full.mp4",
+   "start": 0.0,
+   "end": 13.0,
+   "flip": true,
+   "focus_x": 0.5,
+   "focus_y": 0.5,
+   "source_type": "amador",
+   "creator": "212glassman",
+   "creator_name": "Maurice Belliveau",
+   "url": "https://www.instagram.com/reel/DgCSB5_qjCZ",
+   "views": 1100000,
+   "zoom": 1.0
+  },
+  {
+   "rank": 3,
+   "name": "Bear Hiding in the Tree",
+   "src": "<scratch>/dl/ig_Dd5MRczunmK/full.mp4",
+   "start": 15.5,
+   "end": 26.5,
+   "flip": false,
+   "focus_x": 0.5,
+   "focus_y": 0.5,
+   "source_type": "amador",
+   "creator": "treehaw",
+   "creator_name": "treehaw",
+   "url": "https://www.instagram.com/reel/Dd5MRczunmK",
+   "views": 7900000,
+   "zoom": 1.0
+  },
+  {
+   "rank": 5,
+   "name": "Tourist Walks Up to a Bear",
+   "src": "<scratch>/dl/ig_Ddc6M8FyG_5/full.mp4",
+   "start": 11.5,
+   "end": 26.5,
+   "flip": true,
+   "focus_x": 0.5,
+   "focus_y": 0.45,
+   "source_type": "amador",
+   "creator": "tessandsara",
+   "creator_name": "Tess & Sara",
+   "url": "https://www.instagram.com/reel/Ddc6M8FyG_5",
+   "views": 2400000,
+   "src_crop": [
+    0,
+    500,
+    1080,
+    1420
+   ],
+   "zoom": 1.0
+  },
+  {
+   "rank": 2,
+   "name": "Grizzly Charges the Truck",
+   "src": "<scratch>/dl/ig_DeT8qQXMQ9y/full.mp4",
+   "start": 8.0,
+   "end": 26.5,
+   "flip": false,
+   "focus_x": 0.5,
+   "focus_y": 0.45,
+   "source_type": "amador",
+   "creator": "wildt_rinity",
+   "creator_name": "WILD TRINITY",
+   "url": "https://www.instagram.com/reel/DeT8qQXMQ9y",
+   "views": 1000000,
+   "src_crop": [
+    110,
+    300,
+    860,
+    820
+   ],
+   "zoom": 1.0
+  },
+  {
+   "rank": 1,
+   "name": "Bear Breaks Into the Tent",
+   "src": "<scratch>/dl/ig_DfMiccXICB_/full.mp4",
+   "start": 11.5,
+   "end": 31.0,
+   "flip": false,
+   "focus_x": 0.5,
+   "focus_y": 0.6,
+   "source_type": "amador",
+   "creator": "kirillpotapov",
+   "creator_name": "Kirill Potapov",
+   "url": "https://www.instagram.com/reel/DfMiccXICB_",
+   "views": 7300000,
+   "zoom": 1.0
+  }
+ ]
+}
