@@ -1,0 +1,226 @@
+{
+ "build_dir": "<scratch>/v16/build",
+ "output": "<scratch>/v16/build/the_top_ones_scariest_tornado_encounters_1080p.mp4",
+ "font": "<scratch>/assets/ArchivoBlack-Regular.ttf",
+ "blue": "#44C9F0",
+ "title": [
+  [
+   [
+    "RANKING",
+    "w"
+   ],
+   [
+    "THE",
+    "w"
+   ],
+   [
+    "SCARIEST",
+    "b"
+   ]
+  ],
+  [
+   [
+    "TORNADO",
+    "b"
+   ],
+   [
+    "ENCOUNTERS",
+    "w"
+   ]
+  ]
+ ],
+ "zoom": 1.1,
+ "grade": {
+  "contrast": 1.07,
+  "brightness": 0.01,
+  "saturation": 1.14,
+  "gamma": 1.0
+ },
+ "layout": {
+  "title_top": 138,
+  "title_max_size": 86,
+  "title_max_width": 960,
+  "title_line_gap": 1.13,
+  "video_y": 318,
+  "video_h": 870,
+  "list_top": 1205,
+  "list_bottom": 1600,
+  "row_h_max": 58,
+  "list_font_ratio": 0.72,
+  "list_x": 78,
+  "name_max_x": 905
+ },
+ "audio": {
+  "music": "<scratch>/assets/music/369.mp3",
+  "music_offset": 12.3,
+  "whoosh": "<scratch>/assets/sfx/1490.mp3",
+  "whoosh_peak": 0.7,
+  "whoosh_gain_db": 4,
+  "fade_out": 2.0,
+  "lufs": -14,
+  "true_peak": -5.0,
+  "music_meta": {
+   "title": "Need for speed",
+   "artist": "Arulo",
+   "source": "Mixkit",
+   "license": "Mixkit Stock Music Free License",
+   "url": "https://mixkit.co/free-stock-music/tag/trap/",
+   "license_url": "https://mixkit.co/license/#musicFree"
+  },
+  "sfx_meta": {
+   "title": "Fast whoosh transition",
+   "source": "Mixkit",
+   "license": "Mixkit Sound Effects Free License",
+   "url": "https://mixkit.co/free-sound-effects/whoosh/"
+  }
+ },
+ "post": {
+  "title": "Ranking the SCARIEST Tornado Encounters 🌪️ #shorts",
+  "main_keyword": "SCARIEST",
+  "hook": "Which one would you NOT survive? Drop your #1 👇",
+  "hashtags": [
+   "#tornado",
+   "#stormchasing",
+   "#severeweather"
+  ],
+  "niche_terms": [
+   "tornado",
+   "stormchasing",
+   "severeweather",
+   "storm",
+   "weather"
+  ]
+ },
+ "clips": [
+  {
+   "rank": 4,
+   "name": "Bounce House Gets Launched",
+   "src": "<scratch>/dl/ig_DdsBA_Ijedk/full.mp4",
+   "start": 0.0,
+   "end": 14.4,
+   "flip": false,
+   "focus_x": 0.5,
+   "focus_y": 0.5,
+   "source_type": "amador",
+   "creator": "evanrosenman",
+   "creator_name": "Evan Rosenman",
+   "url": "https://www.instagram.com/reel/DdsBA_Ijedk",
+   "views": 1400000,
+   "zoom": 1.0,
+   "replay": {
+    "start": 6.0,
+    "end": 9.0,
+    "speed": 0.5,
+    "zoom": 1.1,
+    "focus_y": 0.5
+   }
+  },
+  {
+   "rank": 6,
+   "name": "Neighborhood Goes Dark",
+   "src": "<scratch>/dl/ig_Db7KJBCFLaR/full.mp4",
+   "start": 5.0,
+   "end": 16.0,
+   "flip": true,
+   "focus_x": 0.5,
+   "focus_y": 0.5,
+   "source_type": "amador",
+   "creator": "timelessaerialphotography",
+   "creator_name": "Timeless Aerial Photography",
+   "url": "https://www.instagram.com/reel/Db7KJBCFLaR",
+   "views": 1200000,
+   "zoom": 1.0
+  },
+  {
+   "rank": 3,
+   "name": "Power Lines Explode",
+   "src": "<scratch>/dl/ig_DdRMUCyg8_s/full.mp4",
+   "start": 0.0,
+   "end": 8.4,
+   "flip": false,
+   "focus_x": 0.5,
+   "focus_y": 0.5,
+   "source_type": "amador",
+   "creator": "jordanhall_wx",
+   "creator_name": "Jordan Hall",
+   "url": "https://www.instagram.com/reel/DdRMUCyg8_s",
+   "views": 4900000,
+   "zoom": 1.0,
+   "replay": {
+    "start": 0.5,
+    "end": 3.5,
+    "speed": 0.5,
+    "zoom": 1.1,
+    "focus_y": 0.5
+   }
+  },
+  {
+   "rank": 5,
+   "name": "EF3 Crosses the Highway",
+   "src": "<scratch>/dl/ig_DerpItCFT3N/full.mp4",
+   "start": 9.6,
+   "end": 17.6,
+   "flip": true,
+   "focus_x": 0.5,
+   "focus_y": 0.5,
+   "source_type": "amador",
+   "creator": "forbesricky",
+   "creator_name": "Ricky Forbes",
+   "url": "https://www.instagram.com/reel/DerpItCFT3N",
+   "views": 3200000,
+   "zoom": 1.0
+  },
+  {
+   "rank": 2,
+   "name": "Hotel Roof Ripped Off",
+   "src": "<scratch>/dl/ig_DeStRQUFbwB/full.mp4",
+   "start": 0.0,
+   "end": 10.7,
+   "flip": false,
+   "focus_x": 0.5,
+   "focus_y": 0.5,
+   "source_type": "amador",
+   "creator": "catcountry987",
+   "creator_name": "Cat Country 98.7",
+   "url": "https://www.instagram.com/reel/DeStRQUFbwB",
+   "views": 3300000,
+   "zoom": 1.0,
+   "replay": {
+    "start": 0.8,
+    "end": 4.0,
+    "speed": 0.5,
+    "zoom": 1.15,
+    "focus_y": 0.45
+   }
+  },
+  {
+   "rank": 1,
+   "name": "Tornado Hits the Porch",
+   "src": "<scratch>/dl/ig_DdB09jFRet1/full.mp4",
+   "start": 0.0,
+   "end": 15.9,
+   "flip": false,
+   "focus_x": 0.5,
+   "focus_y": 0.5,
+   "source_type": "amador",
+   "creator": "ziregolf",
+   "creator_name": "ZIRE GOLF (orig. TikTok @gcliff.horton)",
+   "url": "https://www.instagram.com/reel/DdB09jFRet1",
+   "views": 3200000,
+   "src_crop": [
+    0,
+    0,
+    672,
+    790
+   ],
+   "zoom": 1.0,
+   "replay": {
+    "start": 6.0,
+    "end": 9.0,
+    "speed": 0.5,
+    "zoom": 1.1,
+    "focus_y": 0.5
+   }
+  }
+ ]
+}
