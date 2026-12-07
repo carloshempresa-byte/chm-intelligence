@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no">
+<title>Lobby</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="stage">
+  <div id="ambient"></div>
+  <div id="glow"></div>
+  <div id="shade"></div>
+
+  <main id="main">
+    <section id="left">
+      <div id="clock">--:--</div>
+      <div id="date">&nbsp;</div>
+
+      <div id="weather" class="hidden">
+        <div class="now">
+          <div id="wIcon" class="wicon"></div>
+          <div id="wTemp" class="temp">--°</div>
+          <div class="wtext">
+            <div id="wDesc">&nbsp;</div>
+            <div id="wMeta" class="dim">&nbsp;</div>
+          </div>
+        </div>
+        <div id="forecast"></div>
+        <div id="wPlace" class="place"></div>
+      </div>
+    </section>
+
+    <section id="right">
+      <div id="card" class="card">
+        <div id="cardEmpty" class="empty hidden"></div>
+        <div id="cardGame" class="hidden">
+          <div class="statusRow">
+            <span id="statusDot" class="dot"></span>
+            <span id="statusText">&nbsp;</span>
+          </div>
+          <div class="gameRow">
+            <div class="coverWrap"><img id="cover" alt=""></div>
+            <div class="gameInfo">
+              <div id="gameName" class="gameName">&nbsp;</div>
+              <div class="stats">
+                <div class="stat" id="statSession"><div class="k">Sessão</div><div class="v" id="vSession">—</div></div>
+                <div class="stat"><div class="k">No total</div><div class="v" id="vTotal">—</div></div>
+              </div>
+            </div>
+          </div>
+          <div id="gameTrophies" class="gameTrophies hidden">
+            <div class="barHead">
+              <span>Troféus deste jogo</span>
+              <span id="gtPct" class="pct">0%</span>
+            </div>
+            <div class="bar"><div id="gtBar" class="fill"></div></div>
+            <div id="gtCounts" class="counts"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="footer">
+    <div id="profile" class="hidden">
+      <img id="avatar" alt="">
+      <div class="who">
+        <div id="onlineId">&nbsp;</div>
+        <div id="level" class="dim">&nbsp;</div>
+      </div>
+      <div id="trophyTotals" class="totals"></div>
+    </div>
+    <div class="hint"><span class="key">OK</span> apps</div>
+  </footer>
+
+  <div id="dock" aria-hidden="true">
+    <div id="dockLabel">&nbsp;</div>
+    <div id="rail"><div id="tiles"></div></div>
+  </div>
+
+  <div id="night"></div>
+  <div id="note" class="hidden"></div>
+</div>
+<script src="app.js"></script>
+</body>
+</html>
