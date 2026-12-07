@@ -20,6 +20,7 @@ public class MainActivity extends Activity {
     private WebView web;
     private AppCatalog apps;
     private PsnClient psn;
+    private AiUsageClient ai;
 
     @Override
     protected void onCreate(Bundle state) {
@@ -28,6 +29,7 @@ public class MainActivity extends Activity {
                 | WindowManager.LayoutParams.FLAG_FULLSCREEN);
         apps = new AppCatalog(this);
         psn = PsnClient.get(this);
+        ai = AiUsageClient.get(this);
 
         web = new WebView(this);
         web.setBackgroundColor(Color.BLACK);
@@ -71,6 +73,7 @@ public class MainActivity extends Activity {
     protected void onStart() {
         super.onStart();
         psn.start();
+        ai.start();
         apps.refreshAsync(new Runnable() {
             public void run() { js("window.lobbyAppsChanged && lobbyAppsChanged()"); }
         });
@@ -95,6 +98,7 @@ public class MainActivity extends Activity {
     protected void onStop() {
         // Fora da tela, não consome rede nem CPU.
         psn.stop();
+        ai.stop();
         super.onStop();
     }
 
@@ -139,6 +143,8 @@ public class MainActivity extends Activity {
     /** Métodos que a página pode chamar. Nenhum deles expõe credenciais. */
     final class Bridge {
         @JavascriptInterface public String psn() { return psn.state(); }
+
+        @JavascriptInterface public String ai() { return ai.state(); }
 
         @JavascriptInterface public String apps() { return apps.json(); }
 

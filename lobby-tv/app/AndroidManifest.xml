@@ -63,6 +63,8 @@
                 <action android:name="app.lobby.tv.SET_NPSSO" />
                 <action android:name="app.lobby.tv.CLEAR_NPSSO" />
                 <action android:name="app.lobby.tv.STATUS" />
+                <action android:name="app.lobby.tv.SET_SECRET" />
+                <action android:name="app.lobby.tv.CLEAR_SECRET" />
             </intent-filter>
         </receiver>
 

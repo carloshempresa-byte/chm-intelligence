@@ -199,7 +199,7 @@
     var empty = $('cardEmpty'), gameBox = $('cardGame'), card = $('card');
 
     if (!psn.configured) {
-      empty.innerHTML = '<h2>Conecte sua conta PSN</h2>No PC, rode <code>set-npsso.ps1</code> e cole o seu código NPSSO. ' +
+      empty.innerHTML = '<h2>Conecte sua conta PSN</h2>No PC, rode <code>set-segredo.ps1</code> e cole o seu código NPSSO. ' +
         'Ele fica guardado só nesta TV, cifrado.';
       empty.classList.remove('hidden'); gameBox.classList.add('hidden');
       $('profile').classList.add('hidden');
@@ -277,6 +277,50 @@
     var a = $('ambient');
     if (url) { a.style.backgroundImage = 'url("' + url + '")'; a.className = 'on'; }
     else a.className = '';
+  }
+
+  /* ------------------------------------------------------------ uso de IA */
+  var aiRaw = '';
+  var fmtReset = new Intl.DateTimeFormat('pt-BR', { timeZone: CFG.tz, weekday: 'short', hour: '2-digit', minute: '2-digit', hour12: false });
+  function resetText(iso) {
+    if (!iso) return '';
+    var t = Date.parse(iso);
+    if (isNaN(t)) return '';
+    var s = (t - Date.now()) / 1000;
+    if (s <= 0) return 'reiniciando';
+    if (s < 3600) return 'reinicia em ' + Math.ceil(s / 60) + ' min';
+    if (s < 18 * 3600) return 'reinicia às ' + fmtClock.format(new Date(t));
+    return 'reinicia ' + fmtReset.format(new Date(t)).replace('.', '').replace(',', ' ·');
+  }
+  function provHtml(name, sub, p) {
+    var body;
+    if (!p || !p.configured) return '';
+    if (p.limits && p.limits.length) {
+      body = '';
+      for (var i = 0; i < p.limits.length && i < 4; i++) {
+        var l = p.limits[i], pct = Math.round(l.pct || 0);
+        var cls = pct >= 95 ? 'full' : pct >= 80 ? 'warn' : '';
+        var right = l.total ? (l.remaining + '/' + l.total + ' restam') : resetText(l.resetsAt);
+        body += '<div class="lim"><div class="lh"><span>' + esc(l.label) + '</span><b>' + pct + '%</b></div>' +
+          '<div class="mini"><i class="' + cls + '" style="width:' + pct + '%"></i></div>' +
+          '<div class="rs">' + esc(right || '') + '</div></div>';
+      }
+      if (p.error) body += '<div class="lim"><div class="rs">dados antigos · ' + esc(p.error) + '</div></div>';
+    } else {
+      body = '<div class="msg">' + (p.error ? 'Indisponível — ' + esc(p.error) : 'Carregando…') + '</div>';
+    }
+    return '<div class="prov"><div class="pname">' + name + '<small>' + sub + '</small></div><div class="lims">' + body + '</div></div>';
+  }
+  function pollAi() {
+    var raw;
+    try { raw = native ? (native.ai ? native.ai() : '{}') : JSON.stringify(MOCK_AI); } catch (e) { return; }
+    if (raw !== aiRaw) { aiRaw = raw; }
+    var a;
+    try { a = JSON.parse(aiRaw); } catch (e) { return; }
+    var html = provHtml('Claude', 'plano', a.claude) + provHtml('Grok', 'plano', a.grok);
+    var card = $('aiCard');
+    if (html) { card.innerHTML = html; card.classList.remove('hidden'); document.body.classList.add('withAi'); }
+    else { card.classList.add('hidden'); document.body.classList.remove('withAi'); }
   }
 
   /* ------------------------------------------------------------ faixa de apps */
@@ -411,6 +455,12 @@
       precipitation_probability_max: [20, 70, 40, 5]
     }
   };
+  var MOCK_AI = {
+    claude: { configured: true, limits: [
+      { label: 'Sessão · 5 h', pct: 42, resetsAt: new Date(Date.now() + 2.3 * 3600e3).toISOString() },
+      { label: 'Semana', pct: 83, resetsAt: new Date(Date.now() + 3.2 * 86400e3).toISOString() } ] },
+    grok: { configured: true, limits: [ { label: 'Janela · 2 h', pct: 30, remaining: 21, total: 30 } ] }
+  };
   var MOCK_APPS = [
     { id: 'a1', label: 'Netflix', kind: 'app' }, { id: 'a2', label: 'YouTube', kind: 'app' },
     { id: 'a3', label: 'Prime Video', kind: 'app' }, { id: 'a4', label: 'Disney+', kind: 'app' },
@@ -420,6 +470,7 @@
   if (PREVIEW) {
     note('prévia com dados de exemplo');
     if (/[?&]state=empty/.test(location.search)) MOCK_PSN = { configured: false };
+    if (/[?&]ai=0/.test(location.search)) MOCK_AI = {};
     if (/[?&]state=offline/.test(location.search)) { MOCK_PSN.status = 'offline'; MOCK_PSN.lastOnline = new Date(Date.now() - 3 * 3600e3).toISOString(); MOCK_PSN.game.current = false; MOCK_PSN.game.lastPlayed = MOCK_PSN.lastOnline; }
     if (/[?&]dock=1/.test(location.search)) setTimeout(openDock, 50);
   }
@@ -429,6 +480,8 @@
   setInterval(tickClock, 1000);
   pollPsn();
   setInterval(pollPsn, CFG.psnEveryMs);
+  pollAi();
+  setInterval(pollAi, 30 * 1000);
   loadApps();
   loadWeatherIfStale();
   setInterval(loadWeatherIfStale, 60 * 1000);
