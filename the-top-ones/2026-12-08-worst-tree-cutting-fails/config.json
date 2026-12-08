@@ -1,0 +1,227 @@
+{
+ "build_dir": "<scratch>/v18/build",
+ "output": "<scratch>/v18/build/the_top_ones_worst_tree_cutting_fails_1080p.mp4",
+ "font": "<scratch>/assets/ArchivoBlack-Regular.ttf",
+ "blue": "#44C9F0",
+ "title": [
+  [
+   [
+    "RANKING",
+    "w"
+   ],
+   [
+    "THE",
+    "w"
+   ],
+   [
+    "WORST",
+    "b"
+   ]
+  ],
+  [
+   [
+    "TREE",
+    "b"
+   ],
+   [
+    "CUTTING",
+    "b"
+   ],
+   [
+    "FAILS",
+    "w"
+   ]
+  ]
+ ],
+ "zoom": 1.1,
+ "grade": {
+  "contrast": 1.07,
+  "brightness": 0.01,
+  "saturation": 1.14,
+  "gamma": 1.0
+ },
+ "layout": {
+  "title_top": 138,
+  "title_max_size": 86,
+  "title_max_width": 960,
+  "title_line_gap": 1.13,
+  "video_y": 318,
+  "video_h": 870,
+  "list_top": 1205,
+  "list_bottom": 1600,
+  "row_h_max": 58,
+  "list_font_ratio": 0.72,
+  "list_x": 78,
+  "name_max_x": 905
+ },
+ "audio": {
+  "music": "<scratch>/assets/music/349.mp3",
+  "music_offset": 4.0,
+  "whoosh": "<scratch>/assets/sfx/1490.mp3",
+  "whoosh_peak": 0.7,
+  "whoosh_gain_db": 4,
+  "fade_out": 2.0,
+  "lufs": -14,
+  "true_peak": -5.0,
+  "music_meta": {
+   "title": "Basketball Training",
+   "artist": "Arulo",
+   "source": "Mixkit",
+   "license": "Mixkit Stock Music Free License",
+   "url": "https://mixkit.co/free-stock-music/tag/hip-hop/",
+   "license_url": "https://mixkit.co/license/#musicFree"
+  },
+  "sfx_meta": {
+   "title": "Fast whoosh transition",
+   "source": "Mixkit",
+   "license": "Mixkit Sound Effects Free License",
+   "url": "https://mixkit.co/free-sound-effects/whoosh/"
+  }
+ },
+ "post": {
+  "title": "Ranking the WORST Tree Cutting Fails 🪓 #shorts",
+  "main_keyword": "WORST",
+  "hook": "Who should never touch a chainsaw again? Drop your #1 👇",
+  "hashtags": [
+   "#treecutting",
+   "#chainsaw",
+   "#lumberjack"
+  ],
+  "niche_terms": [
+   "treecutting",
+   "chainsaw",
+   "lumberjack",
+   "tree",
+   "fails"
+  ]
+ },
+ "clips": [
+  {
+   "rank": 4,
+   "name": "Top Whips on the Power Lines",
+   "src": "<scratch>/dl/ig_DelKnCvhqcU/full.mp4",
+   "start": 1.5,
+   "end": 16.4,
+   "flip": false,
+   "focus_x": 0.5,
+   "focus_y": 0.5,
+   "source_type": "amador",
+   "creator": "benoftheforest",
+   "creator_name": "Benjamin Woroniuk",
+   "url": "https://www.instagram.com/reel/DelKnCvhqcU",
+   "views": 1000000,
+   "src_crop": [
+    0,
+    480,
+    1080,
+    980
+   ],
+   "zoom": 1.0,
+   "replay": {
+    "start": 4.0,
+    "end": 7.0,
+    "speed": 0.5,
+    "zoom": 1.1,
+    "focus_y": 0.5
+   }
+  },
+  {
+   "rank": 5,
+   "name": "Lawn Chair Pole Saw",
+   "src": "<scratch>/dl/ig_DenEUbDPmeK/full.mp4",
+   "start": 0.0,
+   "end": 9.6,
+   "flip": true,
+   "focus_x": 0.5,
+   "focus_y": 0.5,
+   "source_type": "amador",
+   "creator": "gotta___lovett",
+   "creator_name": "gotta___lovett",
+   "url": "https://www.instagram.com/reel/DenEUbDPmeK",
+   "views": 9300000,
+   "src_crop": [
+    0,
+    0,
+    1080,
+    1450
+   ],
+   "zoom": 1.0,
+   "replay": {
+    "start": 3.5,
+    "end": 6.0,
+    "speed": 0.5,
+    "zoom": 1.1,
+    "focus_y": 0.5
+   }
+  },
+  {
+   "rank": 3,
+   "name": "Chainsaw POV: Where Is It Going?",
+   "src": "<scratch>/dl/7705192634398100766/full.mp4",
+   "start": 0.0,
+   "end": 11.8,
+   "flip": false,
+   "focus_x": 0.5,
+   "focus_y": 0.5,
+   "source_type": "amador",
+   "creator": "boeshi",
+   "creator_name": "boeshi",
+   "url": "https://www.tiktok.com/@boeshi/video/7705192634398100766",
+   "views": 3700000,
+   "zoom": 1.0,
+   "replay": {
+    "start": 6.3,
+    "end": 7.8,
+    "speed": 0.5,
+    "zoom": 1.1,
+    "focus_y": 0.5
+   }
+  },
+  {
+   "rank": 2,
+   "name": "Limb Smashes the Roof",
+   "src": "<scratch>/dl/ig_DeOF_1dR4VT/full.mp4",
+   "start": 0.0,
+   "end": 10.0,
+   "flip": true,
+   "focus_x": 0.5,
+   "focus_y": 0.5,
+   "source_type": "amador",
+   "creator": "satistree1",
+   "creator_name": "satistree1",
+   "url": "https://www.instagram.com/reel/DeOF_1dR4VT",
+   "views": 1700000,
+   "zoom": 1.0,
+   "replay": {
+    "start": 5.0,
+    "end": 7.5,
+    "speed": 0.5,
+    "zoom": 1.1,
+    "focus_y": 0.5
+   }
+  },
+  {
+   "rank": 1,
+   "name": "Chopped the Branch He Sat On",
+   "src": "<scratch>/dl/ig_DgICb3qPofq/full.mp4",
+   "start": 0.0,
+   "end": 15.0,
+   "flip": false,
+   "focus_x": 0.5,
+   "focus_y": 0.5,
+   "source_type": "amador",
+   "creator": "gennady.kubik",
+   "creator_name": "Gennady Kubik",
+   "url": "https://www.instagram.com/reel/DgICb3qPofq",
+   "views": 2300000,
+   "zoom": 1.0,
+   "replay": {
+    "start": 12.0,
+    "end": 14.5,
+    "speed": 0.5,
+    "zoom": 1.1,
+    "focus_y": 0.5
+   }
+  }
+ ]
+}
