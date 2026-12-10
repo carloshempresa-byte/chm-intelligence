@@ -1,0 +1,215 @@
+{
+ "build_dir": "<scratch>/v19/build",
+ "output": "<scratch>/v19/build/the_top_ones_worst_monkey_encounters_1080p.mp4",
+ "font": "<repo>/the-top-ones/assets/fonts/ArchivoBlack-Regular.ttf",
+ "blue": "#44C9F0",
+ "title": [
+  [
+   [
+    "RANKING",
+    "w"
+   ],
+   [
+    "THE",
+    "w"
+   ],
+   [
+    "WORST",
+    "b"
+   ]
+  ],
+  [
+   [
+    "MONKEY",
+    "b"
+   ],
+   [
+    "ENCOUNTERS",
+    "w"
+   ]
+  ]
+ ],
+ "zoom": 1.1,
+ "grade": {
+  "contrast": 1.07,
+  "brightness": 0.01,
+  "saturation": 1.14,
+  "gamma": 1.0
+ },
+ "layout": {
+  "title_top": 138,
+  "title_max_size": 86,
+  "title_max_width": 960,
+  "title_line_gap": 1.13,
+  "video_y": 318,
+  "video_h": 870,
+  "list_top": 1205,
+  "list_bottom": 1600,
+  "row_h_max": 58,
+  "list_font_ratio": 0.72,
+  "list_x": 78,
+  "name_max_x": 905
+ },
+ "audio": {
+  "music": "<repo>/the-top-ones/assets/music/998.mp3",
+  "music_offset": 11.0,
+  "whoosh": "<repo>/the-top-ones/assets/sfx/1490.mp3",
+  "whoosh_peak": 0.7,
+  "whoosh_gain_db": 4,
+  "fade_out": 2.0,
+  "lufs": -14,
+  "true_peak": -5.0,
+  "music_meta": {
+   "title": "Hooligans",
+   "artist": "Michael Ramir C.",
+   "source": "Mixkit",
+   "license": "Mixkit Stock Music Free License",
+   "url": "https://mixkit.co/free-stock-music/mood/energetic/",
+   "license_url": "https://mixkit.co/license/#musicFree"
+  },
+  "sfx_meta": {
+   "title": "Fast whoosh transition",
+   "source": "Mixkit",
+   "license": "Mixkit Sound Effects Free License",
+   "url": "https://mixkit.co/free-sound-effects/whoosh/"
+  }
+ },
+ "post": {
+  "title": "Ranking the WORST Monkey Encounters 🐒 #shorts",
+  "main_keyword": "WORST",
+  "hook": "Which tourist got robbed the worst? Drop your #1 👇",
+  "hashtags": [
+   "#monkeyencounter",
+   "#macaque",
+   "#travelfails"
+  ],
+  "niche_terms": [
+   "monkeyencounter",
+   "macaque",
+   "travelfails",
+   "monkey",
+   "travel"
+  ]
+ },
+ "clips": [
+  {
+   "rank": 4,
+   "name": "Beach Monkey Pickpocket",
+   "src": "<scratch>/dl/ig_Ddq9sSGPsTQ/full.mp4",
+   "start": 0.0,
+   "end": 14.0,
+   "flip": false,
+   "focus_x": 0.5,
+   "focus_y": 0.5,
+   "source_type": "amador",
+   "creator": "the_nas",
+   "creator_name": "Guide Nas",
+   "url": "https://www.instagram.com/reel/Ddq9sSGPsTQ",
+   "views": 1700000,
+   "src_crop": [
+    0,
+    0,
+    1080,
+    1340
+   ],
+   "zoom": 1.0
+  },
+  {
+   "rank": 5,
+   "name": "Monkey Stole Her Phone",
+   "src": "<scratch>/dl/ig_DeAV3f6CsFR/full.mp4",
+   "start": 0.0,
+   "end": 15.0,
+   "flip": true,
+   "focus_x": 0.5,
+   "focus_y": 0.5,
+   "source_type": "amador",
+   "creator": "tinyjunglestories",
+   "creator_name": "Tiny Jungle Stories",
+   "url": "https://www.instagram.com/reel/DeAV3f6CsFR",
+   "views": 2600000,
+   "src_crop": [
+    0,
+    0,
+    1080,
+    1340
+   ],
+   "zoom": 1.0
+  },
+  {
+   "rank": 2,
+   "name": "Baboon Wasn't Scared of Him",
+   "src": "<scratch>/dl/ig_DeeiOYvzxZT/full.mp4",
+   "start": 17.0,
+   "end": 33.7,
+   "flip": false,
+   "focus_x": 0.5,
+   "focus_y": 0.5,
+   "source_type": "amador",
+   "creator": "dabiguce",
+   "creator_name": "Shaq Tapu",
+   "url": "https://www.instagram.com/reel/DeeiOYvzxZT",
+   "views": 3400000,
+   "zoom": 1.0,
+   "replay": {
+    "start": 26.5,
+    "end": 29.5,
+    "speed": 0.5,
+    "zoom": 1.1,
+    "focus_y": 0.5
+   }
+  },
+  {
+   "rank": 3,
+   "name": "Two Monkeys Climb Her",
+   "src": "<scratch>/dl/tt_7711904075935157534/full.mp4",
+   "start": 0.0,
+   "end": 9.9,
+   "flip": true,
+   "focus_x": 0.5,
+   "focus_y": 0.5,
+   "source_type": "amador",
+   "creator": "monkey_lovely67",
+   "creator_name": "Monkey lovely",
+   "url": "https://www.tiktok.com/@monkey_lovely67/video/7711904075935157534",
+   "views": 1700000,
+   "zoom": 1.0,
+   "replay": {
+    "start": 2.0,
+    "end": 5.0,
+    "speed": 0.5,
+    "zoom": 1.1,
+    "focus_y": 0.5
+   }
+  },
+  {
+   "rank": 1,
+   "name": "Grabbed the Wrong Banana",
+   "src": "<scratch>/dl/ig_Dd9LR23oLsr/full.mp4",
+   "start": 0.0,
+   "end": 13.9,
+   "flip": false,
+   "focus_x": 0.5,
+   "focus_y": 0.5,
+   "source_type": "amador",
+   "creator": "jake.orm",
+   "creator_name": "jakob",
+   "url": "https://www.instagram.com/reel/Dd9LR23oLsr",
+   "views": 2300000,
+   "src_crop": [
+    0,
+    520,
+    1080,
+    1400
+   ],
+   "zoom": 1.0,
+   "replay": {
+    "start": 2.5,
+    "end": 6.0,
+    "speed": 0.5,
+    "zoom": 1.1,
+    "focus_y": 0.5
+   }
+  }
+ ]
+}
