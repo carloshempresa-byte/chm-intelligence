@@ -9,6 +9,7 @@ sites, programas e jogos por dentro e explicar como um recurso funciona.
 | Arquivo | Função |
 | --- | --- |
 | `.mcp.json` | Registra o servidor MCP `rea` e aponta para as ferramentas em `/opt/rea-tools` |
+| `.claude/settings.json` | Aprova os servidores MCP do projeto automaticamente |
 | `.claude/skills/reverse-engineer-anything/` | Skill do REA (como o agente deve usar as ferramentas) |
 | `scripts/setup-rea-tools.sh` | Instala as ferramentas auxiliares (idempotente, com checksums) |
 
