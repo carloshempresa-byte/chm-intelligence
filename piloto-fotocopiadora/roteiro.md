@@ -2,7 +2,7 @@
 
 **Formato:** vertical 9:16, 1080x1920, 30 fps, Reels e Shorts. **Duração medida na voz: 56,6 s** (a referência tem 52,6 s).
 
-**Status:** roteiro, 6 quadros de teste e uma amostra curta. **Vídeo completo aguardando o OK do Carlos.**
+**Status:** aprovado pelo Carlos e **concluído**. Vídeo final em `entrega/fotocopiadora.mp4` (57,4 s).
 
 **Referência:** `referencias/reel_referencia_Dg8b6U_und7.mp4`
 
@@ -67,13 +67,15 @@ Os valores de população e de átomos são conhecimento geral. Não foram confe
 
 ---
 
-## Para o Carlos decidir
+## Decisões do Carlos
 
-1. **Nome "Claude" na legenda:** mantive porque a referência faz isso. O canal tem a regra de não mostrar marcas. A troca seria "Calma IA, eu só pedi uma cópia".
-2. **"Comenta CÓPIA":** está sem promessa de enviar nada. Se quiser oferecer o prompt, como na referência, alguém precisa responder aos comentários.
+1. O nome "Claude" fica na legenda.
+2. "Comenta CÓPIA" fica sem promessa de envio.
 
 ## Produção
 
-Animação em código (Three.js e Canvas no Chromium), voz `pt-BR-AntonioNeural`, efeitos sintetizados. Tudo gratuito. As cenas 6, 12 e 13 ainda precisam ser animadas.
+Animação em código (Three.js e Canvas no Chromium), voz `pt-BR-AntonioNeural`, efeitos sintetizados. Tudo gratuito.
 
-**Tempo de render do vídeo completo:** de 0,4 a 1,1 s por quadro, com 4 processos em paralelo. São cerca de 1.720 quadros, ou uns 10 minutos.
+Para refazer: instalar `three@0.160.0` em `build/npm`, gerar a voz com `scripts/tts.py` e `scripts/tighten.py` (saída `build/voz_t`) e rodar `scripts/render_completo.sh`.
+
+**Tempo de render do vídeo completo:** de 0,4 a 1,1 s por quadro, com 4 processos em paralelo. São cerca de 1.720 quadros, ou uns 7 minutos.
